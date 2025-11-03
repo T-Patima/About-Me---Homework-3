@@ -1,0 +1,114 @@
+/* กำหนดรูปแบบสำหรับส่วน Header */
+header {
+    background-color: #ff6347;
+    /* สีส้มอมแดง */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+/* ------------------- ส่วน Profile (รูปภาพ + รายละเอียด) ------------------- */
+.profile-section {
+    display: flex;
+    /* เปิดใช้งาน Flexbox */
+    align-items: flex-start;
+    /* จัดแนวตั้งให้ชิดด้านบน (เผื่อรูปภาพกับข้อความสูงไม่เท่ากัน) */
+    margin: 20px;
+    /* ระยะห่างจากขอบหน้า */
+    padding: 10px;
+    /* border: 1px solid #ccc; /* สำหรับดีบัก */
+}
+
+.profile-image-container {
+    flex-shrink: 0;
+    /* ป้องกันไม่ให้รูปภาพถูกย่อขนาด */
+    margin-right: 20px;
+    /* ระยะห่างระหว่างรูปภาพกับข้อความ */
+}
+
+/* CSS สำหรับทำให้รูปภาพเป็นวงกลม (เหมือนเดิม) */
+.profile-img-circle {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-details {
+    /* ปล่อยให้ Flexbox จัดการความกว้างที่เหลือ */
+    /* text-align: left; /* ข้อความในนี้จะชิดซ้ายโดยดีฟอลต์ */
+}
+
+/* จัดรูปแบบข้อความในส่วนรายละเอียด */
+.profile-details p {
+    margin: 5px 0;
+    /* ระยะห่างระหว่างแต่ละบรรทัดข้อมูล */
+    line-height: 1.5;
+}
+
+/* ------------------- ส่วน Experience (ยังคงเป็นตาราง) ------------------- */
+h2 {
+    margin-left: 20px;
+    /* ให้หัวข้อ Experienxe ชิดซ้ายเหมือน Profile */
+    margin-top: 40px;
+}
+
+table {
+    width: calc(100% - 40px);
+    /* ความกว้างของตาราง ลบ padding */
+    margin: 20px;
+    /* จัดกึ่งกลางตาราง */
+    border-collapse: collapse;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* เงาเล็กน้อย */
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    text-align: left;
+    /* ให้ข้อความในตาราง Experienxe ชิดซ้าย */
+}
+
+table th {
+    background-color: #ff6347;
+    /* สีส้มอมแดง */
+    color: white;
+    font-weight: bold;
+}
+
+/* สลับสีพื้นหลังของแถว */
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* ------------------- อื่นๆ ------------------- */
+h3 {
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    background-color: #f2f2f2;
+    color: #555;
+    border-top: 1px solid #e7e7e7;
+}
+
+footer a {
+    color: #ff6347;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* (ถ้ามี) CSS สำหรับ contact.html ก็ยังคงอยู่ใน styles.css ได้ */
